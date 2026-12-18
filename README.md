@@ -14,4 +14,4 @@ Componente React que consome a API de localidades do IBGE utilizando `useEffect`
 - Renderização dinâmica da lista de estados com nome e sigla
 
 ## Autor
-Kaio Moraes Silva — IFMG Campus Ibirité
+Kaio Moraes Silva — IFMG Campus Ibirité https://atv5portifoliokaio.netlify.app/
